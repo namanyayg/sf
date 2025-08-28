@@ -1,0 +1,17 @@
+{
+  "name": "sf-neighborhood-map",
+  "version": "1.0.0",
+  "description": "San Francisco neighborhood map with CSV integration",
+  "main": "script.js",
+  "scripts": {
+    "process-csv": "node process-csv.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0"
+  },
+  "devDependencies": {},
+  "keywords": ["map", "san-francisco", "neighborhoods", "geojson"],
+  "author": "",
+  "license": "MIT"
+}

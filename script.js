@@ -85,6 +85,17 @@ map.on('load', () => {
         ]);
         map.setPaintProperty('water', 'fill-opacity', 0.8);
     }
+    
+    // Load neighborhood data from JSON file
+    fetch('neighborhoods.json')
+        .then(response => response.json())
+        .then(data => {
+            console.log('Loaded neighborhood data:', data);
+            addNeighborhoodData(data);
+        })
+        .catch(error => {
+            console.error('Error loading neighborhood data:', error);
+        });
 });
 
 // Smooth zoom and pan
